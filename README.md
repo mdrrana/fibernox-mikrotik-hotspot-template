@@ -8,6 +8,8 @@ A sleek, responsive, and mobile-friendly MikroTik RouterOS Hotspot login templat
 * 📡 **ISP Billing & Radius ERP:** [https://fibernox.com](https://fibernox.com)
 * ☁️ **Cloud Infrastructure & VPS:** [https://jinix.cloud](https://jinix.cloud)
 * 📱 **Transactional SMS & OTP Gateway:** [https://smsbd.asia](https://smsbd.asia)
+* 🛍️ **Free eCommerce Store Builder:** [https://dokaan.shop](https://dokaan.shop)
+* 🪪 **Free Bio-Link & Portfolio:** [https://aami.bio](https://aami.bio)
 
 ---
 
