@@ -11,6 +11,8 @@ A sleek, responsive, and mobile-friendly MikroTik RouterOS Hotspot login templat
 * 🛍️ **Free eCommerce Store Builder:** [https://dokaan.shop](https://dokaan.shop)
 * 🪪 **Free Bio-Link & Portfolio:** [https://aami.bio](https://aami.bio)
 
+* 🔭 **OLT Monitoring Software (BDCOM / VSOL / Huawei / ZTE):** [https://fibernox.com/tools/olt-monitoring-software-bangladesh.html](https://fibernox.com/tools/olt-monitoring-software-bangladesh.html)
+
 ---
 
 ### ✨ Features
