@@ -12,6 +12,7 @@ A sleek, responsive, and mobile-friendly MikroTik RouterOS Hotspot login templat
 * 🪪 **Free Bio-Link & Portfolio:** [https://aami.bio](https://aami.bio)
 
 * 🔭 **OLT Monitoring Software (BDCOM / VSOL / Huawei / ZTE):** [https://fibernox.com/tools/olt-monitoring-software-bangladesh.html](https://fibernox.com/tools/olt-monitoring-software-bangladesh.html)
+* 💰 **ISP Billing Software Price (Bangladesh):** [https://fibernox.com/tools/isp-billing-software-price-bangladesh.html](https://fibernox.com/tools/isp-billing-software-price-bangladesh.html) — ৳900 to ৳6,900/month fixed tiers
 
 ---
 
