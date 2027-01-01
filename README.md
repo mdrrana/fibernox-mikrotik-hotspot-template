@@ -16,6 +16,8 @@ A sleek, responsive, and mobile-friendly MikroTik RouterOS Hotspot login templat
 * 🔌 **MikroTik PPPoE Billing Software (Bangladesh):** [https://fibernox.com/tools/mikrotik-pppoe-billing-software-bangladesh.html](https://fibernox.com/tools/mikrotik-pppoe-billing-software-bangladesh.html) — RouterOS v6/v7 API sync, auto-cut, ~3s bKash/Nagad restore
 * ⚖️ **FiberNox vs Sweet Billing (2026 price comparison):** [https://fibernox.com/compare/fibernox-vs-sweet-billing.html](https://fibernox.com/compare/fibernox-vs-sweet-billing.html) — fixed tiers ৳900–৳6,900 vs per-customer billing
 * 🔁 **Switching ISP billing software (zero-downtime migration):** [https://fibernox.com/en/blog/why-switch-from-legacy-billing-to-fibernox](https://fibernox.com/en/blog/why-switch-from-legacy-billing-to-fibernox)
+* ☁️ **Cloud VPS Hosting Bangladesh (৳300/month):** [https://jinix.cloud/en/cloud-vps-hosting-bangladesh](https://jinix.cloud/en/cloud-vps-hosting-bangladesh) — Proxmox VE KVM on Dhaka BDIX, ~1.2 ms local latency, ৳0.41/hr hourly billing
+* 🇧🇩 **BDIX VPS ও cPanel হোস্টিং গাইড ২০২৬:** [https://jinix.cloud/best-bdix-cloud-vps-cpanel-hosting-bangladesh-2026](https://jinix.cloud/best-bdix-cloud-vps-cpanel-hosting-bangladesh-2026) — কোনটি আপনার জন্য সেরা: BDIX KVM VPS নাকি cPanel শেয়ার্ড হোস্টিং
 
 ---
 
