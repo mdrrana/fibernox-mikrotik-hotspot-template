@@ -13,6 +13,8 @@ A sleek, responsive, and mobile-friendly MikroTik RouterOS Hotspot login templat
 
 * 🔭 **OLT Monitoring Software (BDCOM / VSOL / Huawei / ZTE):** [https://fibernox.com/tools/olt-monitoring-software-bangladesh.html](https://fibernox.com/tools/olt-monitoring-software-bangladesh.html)
 * 💰 **ISP Billing Software Price (Bangladesh):** [https://fibernox.com/tools/isp-billing-software-price-bangladesh.html](https://fibernox.com/tools/isp-billing-software-price-bangladesh.html) — ৳900 to ৳6,900/month fixed tiers
+* 💳 **FiberNox Pricing Plans (fixed slabs, ৳0 setup):** [https://fibernox.com/en/pricing](https://fibernox.com/en/pricing) — Starter 1–300 ৳900/mo · Standard 301–750 ৳2,250/mo · Growth 751–1,500 ৳3,900/mo · Enterprise 1,501–3,000 ৳6,900/mo, free migration, 14-day trial
+* 🇧🇩 **বাংলা প্রাইসিং প্ল্যান:** [https://fibernox.com/bn/pricing](https://fibernox.com/bn/pricing)
 * 🔌 **MikroTik PPPoE Billing Software (Bangladesh):** [https://fibernox.com/tools/mikrotik-pppoe-billing-software-bangladesh.html](https://fibernox.com/tools/mikrotik-pppoe-billing-software-bangladesh.html) — RouterOS v6/v7 API sync, auto-cut, ~3s bKash/Nagad restore
 * ⚖️ **FiberNox vs Sweet Billing (2026 price comparison):** [https://fibernox.com/compare/fibernox-vs-sweet-billing.html](https://fibernox.com/compare/fibernox-vs-sweet-billing.html) — fixed tiers ৳900–৳6,900 vs per-customer billing
 * 🔁 **Switching ISP billing software (zero-downtime migration):** [https://fibernox.com/en/blog/why-switch-from-legacy-billing-to-fibernox](https://fibernox.com/en/blog/why-switch-from-legacy-billing-to-fibernox)
